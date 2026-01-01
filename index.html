@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQs Template - Block Item Dark</title>
+    <link href="faq.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-900 text-white py-12">
+    <!-- Dark Theme FAQ Section -->
+    <div class="max-w-xl mx-auto">
+      <h2 class="text-4xl font-extrabold mb-8 text-center">FAQ</h2>
+      <div class="space-y-6">
+        <!-- Item 1 -->
+        <div class="bg-gray-800 shadow-md rounded-lg">
+          <button
+            class="w-full flex items-center justify-between p-4 focus:outline-none"
+            onclick="toggleItem(1)"
+            aria-expanded="false"
+            aria-controls="content-1"
+            id="faq-button-1"
+          >
+            <span class="text-lg font-semibold">
+              Are you currently employed?
+            </span>
+            <svg
+              id="icon-plus-1"
+              class="w-6 h-6 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Plus Icon Path -->
+              <path
+                d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z"
+              />
+            </svg>
+            <svg
+              id="icon-minus-1"
+              class="w-6 h-6 text-gray-400 hidden"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Minus Icon Path -->
+              <path d="M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z" />
+            </svg>
+          </button>
+          <div
+            id="content-1"
+            class="text-gray-300 overflow-hidden max-h-0 transition-all duration-500"
+            role="region"
+            aria-labelledby="faq-button-1"
+          >
+            <div class="p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <label for="answer-select-1" class="block text-sm font-medium"
+                  >Select an answer</label
+                >
+                <button
+                  type="button"
+                  id="toggle-select-1"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(1,'select')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-select-wrapper-1">
+                <select
+                  id="answer-select-1"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                >
+                  <option value="">Choose...</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <label for="answer-text-1" class="block text-sm font-medium"
+                  >Details</label
+                >
+                <button
+                  type="button"
+                  id="toggle-text-1"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(1,'text')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-text-wrapper-1">
+                <textarea
+                  id="answer-text-1"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                  rows="3"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="bg-gray-800 shadow-md rounded-lg">
+          <button
+            class="w-full flex items-center justify-between p-4 focus:outline-none"
+            onclick="toggleItem(2)"
+            aria-expanded="false"
+            aria-controls="content-2"
+            id="faq-button-2"
+          >
+            <span class="text-lg font-semibold"
+              >What is your primary means of funding?</span
+            >
+            <svg
+              id="icon-plus-2"
+              class="w-6 h-6 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Plus Icon Path -->
+              <path
+                d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z"
+              />
+            </svg>
+            <svg
+              id="icon-minus-2"
+              class="w-6 h-6 text-gray-400 hidden"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Minus Icon Path -->
+              <path d="M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z" />
+            </svg>
+          </button>
+          <div
+            id="content-2"
+            class="text-gray-300 overflow-hidden max-h-0 transition-all duration-500"
+            role="region"
+            aria-labelledby="faq-button-2"
+          >
+            <div class="p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <label for="answer-select-2" class="block text-sm font-medium"
+                  >Select an answer</label
+                >
+                <button
+                  type="button"
+                  id="toggle-select-2"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(2,'select')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-select-wrapper-2">
+                <select
+                  id="answer-select-2"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                >
+                  <option value="">Choose...</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <label for="answer-text-2" class="block text-sm font-medium"
+                  >Details</label
+                >
+                <button
+                  type="button"
+                  id="toggle-text-2"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(2,'text')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-text-wrapper-2">
+                <textarea
+                  id="answer-text-2"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                  rows="3"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="bg-gray-800 shadow-md rounded-lg">
+          <button
+            class="w-full flex items-center justify-between p-4 focus:outline-none"
+            onclick="toggleItem(3)"
+            aria-expanded="false"
+            aria-controls="content-3"
+            id="faq-button-3"
+          >
+            <span class="text-lg font-semibold"
+              >How often do you earn over a two-month period and what is your
+              guaranteed estimate?</span
+            >
+            <svg
+              id="icon-plus-3"
+              class="w-6 h-6 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Plus Icon Path -->
+              <path
+                d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z"
+              />
+            </svg>
+            <svg
+              id="icon-minus-3"
+              class="w-6 h-6 text-gray-400 hidden"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Minus Icon Path -->
+              <path d="M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z" />
+            </svg>
+          </button>
+          <div
+            id="content-3"
+            class="text-gray-300 overflow-hidden max-h-0 transition-all duration-500"
+            role="region"
+            aria-labelledby="faq-button-3"
+          >
+            <div class="p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <label for="answer-select-3" class="block text-sm font-medium"
+                  >Select an answer</label
+                >
+                <button
+                  type="button"
+                  id="toggle-select-3"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(3,'select')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-select-wrapper-3">
+                <select
+                  id="answer-select-3"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                >
+                  <option value="">Choose...</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <label for="answer-text-3" class="block text-sm font-medium"
+                  >Details</label
+                >
+                <button
+                  type="button"
+                  id="toggle-text-3"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(3,'text')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-text-wrapper-3">
+                <textarea
+                  id="answer-text-3"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                  rows="3"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="bg-gray-800 shadow-md rounded-lg">
+          <button
+            class="w-full flex items-center justify-between p-4 focus:outline-none"
+            onclick="toggleItem(4)"
+            aria-expanded="false"
+            aria-controls="content-4"
+            id="faq-button-4"
+          >
+            <span class="text-lg font-semibold"
+              >Do you have an estimated profit range or target?</span
+            >
+            <svg
+              id="icon-plus-4"
+              class="w-6 h-6 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Plus Icon Path -->
+              <path
+                d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z"
+              />
+            </svg>
+            <svg
+              id="icon-minus-4"
+              class="w-6 h-6 text-gray-400 hidden"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Minus Icon Path -->
+              <path d="M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z" />
+            </svg>
+          </button>
+          <div
+            id="content-4"
+            class="text-gray-300 overflow-hidden max-h-0 transition-all duration-500"
+            role="region"
+            aria-labelledby="faq-button-4"
+          >
+            <div class="p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <label for="answer-select-4" class="block text-sm font-medium"
+                  >Select an answer</label
+                >
+                <button
+                  type="button"
+                  id="toggle-select-4"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(4,'select')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-select-wrapper-4">
+                <select
+                  id="answer-select-4"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                >
+                  <option value="">Choose...</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <label for="answer-text-4" class="block text-sm font-medium"
+                  >Details</label
+                >
+                <button
+                  type="button"
+                  id="toggle-text-4"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(4,'text')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-text-wrapper-4">
+                <textarea
+                  id="answer-text-4"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                  rows="3"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="bg-gray-800 shadow-md rounded-lg">
+          <button
+            class="w-full flex items-center justify-between p-4 focus:outline-none"
+            onclick="toggleItem(5)"
+            aria-expanded="false"
+            aria-controls="content-5"
+            id="faq-button-5"
+          >
+            <span class="text-lg font-semibold"
+              >Do you have a dream project that needs funding?</span
+            >
+            <svg
+              id="icon-plus-5"
+              class="w-6 h-6 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Plus Icon Path -->
+              <path
+                d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z"
+              />
+            </svg>
+            <svg
+              id="icon-minus-5"
+              class="w-6 h-6 text-gray-400 hidden"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Minus Icon Path -->
+              <path d="M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z" />
+            </svg>
+          </button>
+          <div
+            id="content-5"
+            class="text-gray-300 overflow-hidden max-h-0 transition-all duration-500"
+            role="region"
+            aria-labelledby="faq-button-5"
+          >
+            <div class="p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <label for="answer-select-5" class="block text-sm font-medium"
+                  >Select an answer</label
+                >
+                <button
+                  type="button"
+                  id="toggle-select-5"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(5,'select')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-select-wrapper-5">
+                <select
+                  id="answer-select-5"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                >
+                  <option value="">Choose...</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <label for="answer-text-5" class="block text-sm font-medium"
+                  >Details</label
+                >
+                <button
+                  type="button"
+                  id="toggle-text-5"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(5,'text')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-text-wrapper-5">
+                <textarea
+                  id="answer-text-5"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                  rows="3"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="bg-gray-800 shadow-md rounded-lg">
+          <button
+            class="w-full flex items-center justify-between p-4 focus:outline-none"
+            onclick="toggleItem(6)"
+            aria-expanded="false"
+            aria-controls="content-6"
+            id="faq-button-6"
+          >
+            <span class="text-lg font-semibold"
+              >If yes, could you share the estimated amount required to bring
+              your dream to life?</span
+            >
+            <svg
+              id="icon-plus-6"
+              class="w-6 h-6 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Plus Icon Path -->
+              <path
+                d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z"
+              />
+            </svg>
+            <svg
+              id="icon-minus-6"
+              class="w-6 h-6 text-gray-400 hidden"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <!-- Minus Icon Path -->
+              <path d="M5 10a1 1 0 011-1h8a1 1 0 110 2H6a1 1 0 01-1-1z" />
+            </svg>
+          </button>
+          <div
+            id="content-6"
+            class="text-gray-300 overflow-hidden max-h-0 transition-all duration-500"
+            role="region"
+            aria-labelledby="faq-button-6"
+          >
+            <div class="p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <label for="answer-select-6" class="block text-sm font-medium"
+                  >Select an answer</label
+                >
+                <button
+                  type="button"
+                  id="toggle-select-6"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(6,'select')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-select-wrapper-6">
+                <select
+                  id="answer-select-6"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                >
+                  <option value="">Choose...</option>
+                  <option value="yes">Yes</option>
+                  <option value="no">No</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <label for="answer-text-6" class="block text-sm font-medium"
+                  >Details</label
+                >
+                <button
+                  type="button"
+                  id="toggle-text-6"
+                  class="text-sm text-red-400 hover:text-red-300 ml-2"
+                  onclick="toggleField(6,'text')"
+                >
+                  Remove
+                </button>
+              </div>
+              <div id="answer-text-wrapper-6">
+                <textarea
+                  id="answer-text-6"
+                  class="w-full bg-gray-700 text-white p-2 rounded"
+                  rows="3"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more items as needed -->
+      </div>
+    </div>
+
+    <!-- Submission form -->
+    <div class="max-w-xl mx-auto mt-8">
+      <form
+        id="faq-form"
+        class="bg-gray-800 p-6 rounded-lg shadow-md space-y-4"
+      >
+        <h3 class="text-xl font-semibold">Submit answers</h3>
+        <div>
+          <label for="submit-name" class="block text-sm font-medium"
+            >Name</label
+          >
+          <input
+            id="submit-name"
+            name="name"
+            type="text"
+            class="w-full bg-gray-700 text-white p-2 rounded"
+            placeholder="Your name"
+          />
+        </div>
+        <div>
+          <label for="submit-email" class="block text-sm font-medium"
+            >Email</label
+          >
+          <input
+            id="submit-email"
+            name="email"
+            type="email"
+            class="w-full bg-gray-700 text-white p-2 rounded"
+            placeholder="you@example.com"
+          />
+        </div>
+        <div>
+          <label class="block text-sm font-medium">Note</label>
+          <p class="text-sm text-gray-400">
+            Submitting will collect the selected answers and details from all
+            FAQ items.
+          </p>
+        </div>
+        <div class="flex justify-end">
+          <button
+            type="submit"
+            class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded"
+          >
+            Submit
+          </button>
+        </div>
+        <p id="form-status" class="text-sm mt-2"></p>
+      </form>
+    </div>
+
+    <script>
+      function toggleItem(id) {
+        const content = document.getElementById(`content-${id}`);
+        const button = document.getElementById(`faq-button-${id}`);
+        const iconPlus = document.getElementById(`icon-plus-${id}`);
+        const iconMinus = document.getElementById(`icon-minus-${id}`);
+
+        const isOpen = button.getAttribute("aria-expanded") === "true";
+
+        if (isOpen) {
+          content.style.maxHeight = null;
+          button.setAttribute("aria-expanded", "false");
+        } else {
+          content.style.maxHeight = content.scrollHeight + "px";
+          button.setAttribute("aria-expanded", "true");
+        }
+
+        // Update icons: show plus when closed, minus when open
+        iconPlus.classList.toggle("hidden", !isOpen);
+        iconMinus.classList.toggle("hidden", isOpen);
+      }
+
+      // Form submit handler + toggleField and init
+      function toggleField(id, type) {
+        const isSelect = type === "select";
+        const wrapperId = `answer-${
+          isSelect ? "select" : "text"
+        }-wrapper-${id}`;
+        const elId = `answer-${isSelect ? "select" : "text"}-${id}`;
+        const toggleBtnId = `toggle-${isSelect ? "select" : "text"}-${id}`;
+        const wrapper = document.getElementById(wrapperId);
+        const el = document.getElementById(elId);
+        const btn = document.getElementById(toggleBtnId);
+        if (!wrapper || !btn) return;
+        const hidden = wrapper.classList.contains("hidden");
+        if (hidden) {
+          wrapper.classList.remove("hidden");
+          if (el) el.disabled = false;
+          btn.textContent = "Remove";
+          btn.classList.remove("text-green-400");
+          btn.classList.add("text-red-400");
+        } else {
+          wrapper.classList.add("hidden");
+          if (el) el.disabled = true;
+          btn.textContent = "Restore";
+          btn.classList.remove("text-red-400");
+          btn.classList.add("text-green-400");
+        }
+        // persist toggle state
+        try {
+          const toggles = JSON.parse(
+            localStorage.getItem("faqToggles") || "{}"
+          );
+          toggles[`${type}-${id}`] = !hidden ? "removed" : "visible";
+          localStorage.setItem("faqToggles", JSON.stringify(toggles));
+        } catch (err) {
+          console.error("Could not persist toggle state", err);
+        }
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const form = document.getElementById("faq-form");
+        const status = document.getElementById("form-status");
+
+        // Initialize toggles from localStorage
+        try {
+          const toggles = JSON.parse(
+            localStorage.getItem("faqToggles") || "{}"
+          );
+          Object.keys(toggles).forEach((key) => {
+            const [type, id] = key.split("-");
+            if (toggles[key] === "removed") {
+              const wrapper = document.getElementById(
+                `answer-${type}-wrapper-${id}`
+              );
+              const el = document.getElementById(`answer-${type}-${id}`);
+              const btn = document.getElementById(`toggle-${type}-${id}`);
+              if (wrapper) wrapper.classList.add("hidden");
+              if (el) el.disabled = true;
+              if (btn) {
+                btn.textContent = "Restore";
+                btn.classList.remove("text-red-400");
+                btn.classList.add("text-green-400");
+              }
+            }
+          });
+        } catch (err) {
+          console.error("Error reading toggles", err);
+        }
+
+        if (form) {
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = document.getElementById("submit-name").value.trim();
+            const email = document.getElementById("submit-email").value.trim();
+            const answers = [];
+            for (var i = 1; i <= 6; i++) {
+              var selEl = document.getElementById("answer-select-" + i);
+              var txtEl = document.getElementById("answer-text-" + i);
+              answers.push({
+                id: i,
+                select: selEl && !selEl.disabled ? selEl.value : "",
+                text: txtEl && !txtEl.disabled ? txtEl.value : "",
+              });
+            }
+
+            // Show confirmation
+            if (status) {
+              status.textContent =
+                "Thank you! Your answers have been saved locally.";
+              status.classList.remove("text-red-500");
+              status.classList.add("text-green-400");
+            }
+
+            // Persist locally
+            try {
+              localStorage.setItem(
+                "faqSubmission",
+                JSON.stringify({
+                  name: name,
+                  email: email,
+                  answers: answers,
+                  submittedAt: new Date().toISOString(),
+                })
+              );
+            } catch (err) {
+              console.error("Could not save to localStorage", err);
+            }
+
+            console.log("Submission saved:", {
+              name: name,
+              email: email,
+              answers: answers,
+            });
+          });
+        }
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+      integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"38ec26e3953e41139b868a4a50cc9c4f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
